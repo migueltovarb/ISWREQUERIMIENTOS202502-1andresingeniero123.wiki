@@ -48,7 +48,7 @@ En esta wiki se incluye la información técnica y conceptual que respalda el de
 
 1. **[[a]]** - Justificación del proyecto y contexto
 2. **[[b]]** - Requisitos funcionales y no funcionales
-3. **[[c]** - Narrativas desde la perspectiva del usuario
+3. **[[c]]** - Narrativas desde la perspectiva del usuario
 4. **[[4]]** - Descripción detallada de interacciones
 5. **[[5]]** - Modelado visual del sistema
 6. **[[6]]** - Prototipos y mockups
