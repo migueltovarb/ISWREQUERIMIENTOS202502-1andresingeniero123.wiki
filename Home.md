@@ -46,17 +46,14 @@ Diseñar y documentar un sistema de información que gestione el registro y segu
 
 En esta wiki se incluye la información técnica y conceptual que respalda el desarrollo del sistema:
 
-1. **[[a]]** - Justificación del proyecto y contexto
-2. **[[b]]** - Requisitos funcionales y no funcionales
-3. **[[c]]** - Narrativas desde la perspectiva del usuario
-4. **[[4]]** - Descripción detallada de interacciones
-5. **[[5]]** - Modelado visual del sistema
-6. **[[6]]** - Prototipos y mockups
-7. **[[7]]** - Decisiones técnicas y tecnologías
-8. **[[8]]** - Guía para voluntarios
-9. **[[9]]** - Guía para gestión administrativa
-10. **[[]]** - Estrategia de validación del sistema
-11. **[[Conclusiones]]** - Reflexiones finales del proyecto
+1. **[[Justificación del proyecto y análisis del problema.]]** 
+2. **[[Objetivos generales y específicos.]]** 
+3. **[[Análisis y modelado de requerimientos.]]** 
+4. **[[Historias de usuario, casos de uso y diagramas representativos.]]** 
+5. **[[Manuales de usuario y administrador.]]** 
+6. **[[Especificaciones técnicas]]**
+7. **[[Prototipos, evidencias del desarrollo y resultados.]]** 
+8. **[[Conclusiones y referencias utilizadas.]]** 
 
 ##  Autor del Proyecto
 
