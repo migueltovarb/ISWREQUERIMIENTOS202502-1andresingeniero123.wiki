@@ -34,7 +34,7 @@ Diseñar y documentar un sistema de información que gestione el registro y segu
 - Documentar cada fase del desarrollo mediante herramientas de gestión de requisitos
 - Implementar un sistema funcional que cumpla con los estándares de calidad
 
-## ✨Características Clave
+## Características Clave
 
 - **Usabilidad**: Diseño pensado en la simplicidad y eficiencia de las operaciones de gestión de voluntarios
 - **Seguridad**: Manejo responsable de la información conforme a las políticas de protección de datos personales
