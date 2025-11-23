@@ -73,6 +73,10 @@ El sistema está desplegado y disponible en entorno de desarrollo:
 
 Se invita a los lectores a revisar la documentación completa disponible en este repositorio, donde se presenta el proceso detallado desde la concepción del sistema hasta la elaboración final de sus artefactos técnicos y funcionales.
 
+Video Explicativo
+
+https://youtu.be/ZCOrbFbLGfM
+
 ---
 
 *Última actualización: Noviembre 2025*
